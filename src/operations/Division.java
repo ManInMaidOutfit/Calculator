@@ -13,6 +13,7 @@ public class Division implements Operation
         {
             throw IllegalArgumentException();
         }
+        return a / b;
     }
     
     @Override
