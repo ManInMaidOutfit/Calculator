@@ -19,6 +19,10 @@ public class Main {
         double result2 = calculator.calculate(10, 5);
         System.out.println("10 " + calculator.getCurrentOperationSymbol() + " 5 = " + result2);
         
+        calculator.setOperation(new Multiply());
+        double result4 = calculator.calculate(10, 5);
+        System.out.println("10 " + calculator.getCurrentOperationSymbol() + " 5 = " + result4);
+
         // Еще один тест
         calculator.setOperation(new Add());
         double result3 = calculator.calculate(100, 200);
