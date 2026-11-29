@@ -9,6 +9,6 @@ public class Add implements Operation
     
     @Override
     public String getSymbol() {
-        return "x";
+        return "*";
     }
 }
